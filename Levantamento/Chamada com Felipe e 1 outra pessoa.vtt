@@ -1,0 +1,2731 @@
+WEBVTT
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/6-0
+00:00:04.063 --> 00:00:08.903
+<v Felipe Viana de Almeida>A quantidade de produtos é hoje a gente
+tem 2 principais.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/8-0
+00:00:10.063 --> 00:00:16.336
+<v Felipe Viana de Almeida>Que são os que têm mais acesso e que
+precisam mais dessa otimização, não é?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/8-1
+00:00:16.336 --> 00:00:19.143
+<v Felipe Viana de Almeida>Deixa eu compartilhar a tela aqui.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/9-0
+00:00:24.583 --> 00:00:29.223
+<v Felipe Viana de Almeida>Então hoje os 2 principais produtos que a
+gente trabalha é a intranet.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/10-0
+00:00:35.863 --> 00:00:37.703
+<v Felipe Viana de Almeida>E o portal de educação.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/11-0
+00:00:39.063 --> 00:00:41.463
+<v Felipe Viana de Almeida>Esses são os produtos que são</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/12-0
+00:00:42.503 --> 00:00:43.623
+<v Felipe Viana de Almeida>Martins.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/14-0
+00:00:46.583 --> 00:00:51.609
+<v Felipe Viana de Almeida>Então, a intranet,
+ele é um sistema voltado para o servidor.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/14-1
+00:00:51.609 --> 00:00:57.212
+<v Felipe Viana de Almeida>Quando eu digo servidor é servidor,
+no caso o servidor público, tá?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/14-2
+00:00:57.212 --> 00:01:00.343
+<v Felipe Viana de Almeida>Então é servidor de sistema, servidor.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/13-0
+00:00:57.623 --> 00:00:58.223
+<v Ronaldo Robledo Mendes De Souza>Mm-hmm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/15-0
+00:01:00.423 --> 00:01:04.384
+<v Felipe Viana de Almeida>Público,
+ele é mais voltado aqui para o servidor,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/15-1
+00:01:04.384 --> 00:01:07.474
+<v Felipe Viana de Almeida>né?
+Ele precisa de autenticação e essa</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/15-2
+00:01:07.474 --> 00:01:11.515
+<v Felipe Viana de Almeida>autenticação realmente a gente faz com o
+core SSO,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/15-3
+00:01:11.515 --> 00:01:16.823
+<v Felipe Viana de Almeida>mas aí vai ser trocado pelo novo formato
+aí do micro serviços, né?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/18-0
+00:01:17.703 --> 00:01:25.705
+<v Felipe Viana de Almeida>a gente também vai entrar nessa migração
+junto da intranet e aqui o que é o grande</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/18-1
+00:01:25.705 --> 00:01:33.322
+<v Felipe Viana de Almeida>peso dele assim onde consome um pouco
+mais de recursos essa parte aqui chamado</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/18-2
+00:01:33.322 --> 00:01:34.383
+<v Felipe Viana de Almeida>de sorteios</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/19-0
+00:01:34.903 --> 00:01:39.629
+<v Felipe Viana de Almeida>Chama sorteios e plateias, né?
+Sorteios e plateia de plateia era um</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/19-1
+00:01:39.629 --> 00:01:42.895
+<v Felipe Viana de Almeida>produto antigo que não era feito em
+WordPress,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/19-2
+00:01:42.895 --> 00:01:46.996
+<v Felipe Viana de Almeida>mas ele foi descontinuado e integraram
+dentro da intranet,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/19-3
+00:01:46.996 --> 00:01:50.263
+<v Felipe Viana de Almeida>mas futuramente eles vão se separar
+novamente.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/20-0
+00:01:50.903 --> 00:01:57.758
+<v Felipe Viana de Almeida>É foi só trouxeram para cá só para o
+produto de certo modo assim não morrer</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/20-1
+00:01:57.758 --> 00:02:04.433
+<v Felipe Viana de Almeida>porque o plateia ele meio que foi o
+precursor aqui desse dessa questão de</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/20-2
+00:02:04.433 --> 00:02:08.583
+<v Felipe Viana de Almeida>distribuição de ingressos de cortesias né
+que</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/21-0
+00:02:09.223 --> 00:02:15.623
+<v Felipe Viana de Almeida>Que é isso que é muito forte aqui dentro
+da intranet, então eles têm um.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/22-0
+00:02:16.823 --> 00:02:22.422
+<v Felipe Viana de Almeida>Eles fazem a distribuição aqui de
+ingressos, de produtos, de serviços,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/22-1
+00:02:22.422 --> 00:02:26.365
+<v Felipe Viana de Almeida>cursos, várias coisas,
+e aí o pessoal que acessa,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/22-2
+00:02:26.365 --> 00:02:27.943
+<v Felipe Viana de Almeida>ele faz a inscrição.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/23-0
+00:02:29.063 --> 00:02:35.283
+<v Felipe Viana de Almeida>E aí o sistema vai guardando essas
+inscrições, depois tem que fazer sorteio.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/23-1
+00:02:35.283 --> 00:02:40.454
+<v Felipe Viana de Almeida>É dependendo de ações,
+tem que fazer envio de e-mails em massa.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/23-2
+00:02:40.454 --> 00:02:45.463
+<v Felipe Viana de Almeida>É e aí quando a gente tem uma quantidade
+muito grande ali de.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/24-0
+00:02:45.863 --> 00:02:49.454
+<v Felipe Viana de Almeida>De e-mails,
+o servidor não dá conta de mandar tudo,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/24-1
+00:02:49.454 --> 00:02:54.219
+<v Felipe Viana de Almeida>né? Ele manda até onde ele aguenta,
+depois para. Geralmente são 500,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/24-2
+00:02:54.219 --> 00:02:59.743
+<v Felipe Viana de Almeida>600 e-mails, mas são exceções. Não são.
+Não é com frequência que precisa mandar</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/24-3
+00:02:59.743 --> 00:03:01.263
+<v Felipe Viana de Almeida>uma quantidade grande.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/25-0
+00:03:01.623 --> 00:03:05.924
+<v Felipe Viana de Almeida>Geralmente são,
+é uma quantidade bem menor ali,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/25-1
+00:03:05.924 --> 00:03:10.135
+<v Felipe Viana de Almeida>no máximo ali, numa média de 20,
+30 ingressos.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/25-2
+00:03:10.135 --> 00:03:14.704
+<v Felipe Viana de Almeida>Mas eles têm bastante inscrição, né?
+É e bastante.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/25-3
+00:03:14.704 --> 00:03:17.303
+<v Felipe Viana de Almeida>Eles cadastram aqui bastante.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/26-0
+00:03:17.783 --> 00:03:23.338
+<v Felipe Viana de Almeida>Sorteio e aí isso vai conforme vai
+passando o tempo, vai crescendo. Então,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/26-1
+00:03:23.338 --> 00:03:28.598
+<v Felipe Viana de Almeida>inicialmente, quando tinha poucos,
+poucos produtos, poucas inscrições,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/26-2
+00:03:28.598 --> 00:03:33.783
+<v Felipe Viana de Almeida>o sistema por si dava conta.
+Só que ele está crescendo. Hoje a gente.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/27-0
+00:03:34.023 --> 00:03:40.260
+<v Felipe Viana de Almeida>Deixa eu ver quanto a gente tem aqui de
+inscrições. Intranet, intranet,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/27-1
+00:03:40.260 --> 00:03:45.458
+<v Felipe Viana de Almeida>inscrições. Aqui a gente já está,
+a gente está com 344.000.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/27-2
+00:03:45.458 --> 00:03:50.743
+<v Felipe Viana de Almeida>Eu acho que deve ter um pouco mais de um
+ano aí que a gente.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/28-0
+00:03:51.463 --> 00:03:54.987
+<v Felipe Viana de Almeida>Liberou essa parte aí e aí cada vez mais
+ela vai crescendo.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/28-1
+00:03:54.987 --> 00:03:59.626
+<v Felipe Viana de Almeida>A quantidade de usuários vai crescendo,
+a quantidade de parcerias que eles vão</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/28-2
+00:03:59.626 --> 00:04:03.679
+<v Felipe Viana de Almeida>fechando é está crescendo.
+Então eles estão ofertando mais produtos,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/28-3
+00:04:03.679 --> 00:04:06.263
+<v Felipe Viana de Almeida>então a gente começa a ter mais
+inscrições.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/29-0
+00:04:06.743 --> 00:04:11.599
+<v Felipe Viana de Almeida>E aí isso tudo começa a crescer, não é?
+E aí todos os sistemas,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/29-1
+00:04:11.599 --> 00:04:17.517
+<v Felipe Viana de Almeida>esses daqui que a gente trabalha aqui na
+Squad, eles são feitos em WordPress,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/29-2
+00:04:17.517 --> 00:04:21.235
+<v Felipe Viana de Almeida>não é?
+A gente utiliza a estrutura do WordPress,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/29-3
+00:04:21.235 --> 00:04:23.663
+<v Felipe Viana de Almeida>principalmente aqui na parte de.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/30-0
+00:04:24.063 --> 00:04:28.653
+<v Felipe Viana de Almeida>De cadastros e gerenciamento da das
+informações,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/30-1
+00:04:28.653 --> 00:04:31.463
+<v Felipe Viana de Almeida>então aqui dentro de sorteios.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/31-0
+00:04:33.143 --> 00:04:38.162
+<v Felipe Viana de Almeida>É onde a gente tem toda a parte de
+cadastro, de edição,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/31-1
+00:04:38.162 --> 00:04:43.362
+<v Felipe Viana de Almeida>onde a gente consegue visualizar as
+listas de inscrições,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/31-2
+00:04:43.362 --> 00:04:48.023
+<v Felipe Viana de Almeida>gerar o sorteio aqui do evento,
+fazer a divulgação.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/32-0
+00:04:49.303 --> 00:04:54.733
+<v Felipe Viana de Almeida>É liberar aqui para fazer a divulgação na
+página,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/32-1
+00:04:54.733 --> 00:05:02.879
+<v Felipe Viana de Almeida>fazer disparos de e-mails e tudo mais. É,
+e aí a parte de cadastramento de</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/32-2
+00:05:02.879 --> 00:05:05.703
+<v Felipe Viana de Almeida>cadastramento no banco de.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/33-0
+00:05:06.023 --> 00:05:09.929
+<v Felipe Viana de Almeida>Até da montagem dessas listagens aqui de
+inscritos,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/33-1
+00:05:09.929 --> 00:05:15.262
+<v Felipe Viana de Almeida>é depois para fazer a parte de sorteio.
+A gente faz tudo com PHP puro.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/33-2
+00:05:15.262 --> 00:05:20.821
+<v Felipe Viana de Almeida>A gente não usa a estrutura do Wordpress,
+faz a construção direto no PHP,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/33-3
+00:05:20.821 --> 00:05:22.023
+<v Felipe Viana de Almeida>cria as funções.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/34-0
+00:05:22.103 --> 00:05:29.843
+<v Felipe Viana de Almeida>E aí depois traz os resultados aqui para
+dentro do Wordpress. Então a intranet,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/34-1
+00:05:29.843 --> 00:05:36.325
+<v Felipe Viana de Almeida>ela tem hoje a gente está aqui com
+aproximadamente 40000 usuários.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/34-2
+00:05:36.325 --> 00:05:37.583
+<v Felipe Viana de Almeida>Estava 39970.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/35-0
+00:05:38.183 --> 00:05:44.641
+<v Felipe Viana de Almeida>Usuários cadastrados na plataforma,
+a gente está com uma média aí de um pouco</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/35-1
+00:05:44.641 --> 00:05:48.532
+<v Felipe Viana de Almeida>mais de 300000 acessos por mês.
+Às vezes mais,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/35-2
+00:05:48.532 --> 00:05:53.583
+<v Felipe Viana de Almeida>dificilmente está batendo menos que 300,
+às vezes bate mais.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/36-0
+00:05:54.103 --> 00:05:59.823
+<v Felipe Viana de Almeida>Quando tem algum tipo de divulgação ou
+tudo mais, acho que até em setembro,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/36-1
+00:05:59.823 --> 00:06:05.920
+<v Felipe Viana de Almeida>acho que passou de 700000 e em outubro
+estava quase em 500, se eu não me engano,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/36-2
+00:06:05.920 --> 00:06:08.103
+<v Felipe Viana de Almeida>500000 acessos tinha dado no.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/37-0
+00:06:09.463 --> 00:06:13.543
+<v Felipe Viana de Almeida>No mês,
+deixa eu ver que sistemas SMA para net.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/38-0
+00:06:21.663 --> 00:06:23.343
+<v Felipe Viana de Almeida>Relatórios, engajamento.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/39-0
+00:06:30.343 --> 00:06:31.543
+<v Felipe Viana de Almeida>Sure is a strange thing.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/40-0
+00:06:34.023 --> 00:06:38.754
+<v Felipe Viana de Almeida>Então, durante o mês de outubro,
+por exemplo,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/40-1
+00:06:38.754 --> 00:06:42.663
+<v Felipe Viana de Almeida>nós tivemos aqui 540000 visualizações.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/41-0
+00:06:43.943 --> 00:06:45.063
+<v Felipe Viana de Almeida>em setembro.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/42-0
+00:06:46.583 --> 00:06:48.743
+<v Felipe Viana de Almeida>de 748 mil</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/43-0
+00:06:50.823 --> 00:06:52.023
+<v Felipe Viana de Almeida>Yagosto.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/44-0
+00:06:53.743 --> 00:06:57.700
+<v Felipe Viana de Almeida>350.
+E aí os outros meses ele segue nessa</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/44-1
+00:06:57.700 --> 00:07:04.389
+<v Felipe Viana de Almeida>média que eu falei, 350, 319.
+Mas como em setembro teve uma divulgação</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/44-2
+00:07:04.389 --> 00:07:09.383
+<v Felipe Viana de Almeida>pelo próprio secretário aqui,
+então acabou tendo um.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/45-0
+00:07:09.543 --> 00:07:14.553
+<v Felipe Viana de Almeida>pico ali de visualizações,
+de inscrições e tudo mais.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/45-1
+00:07:14.553 --> 00:07:20.028
+<v Felipe Viana de Almeida>Eu Acredito que é outubro,
+esse esses acessos a mais aqui,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/45-2
+00:07:20.028 --> 00:07:24.668
+<v Felipe Viana de Almeida>chegando a 500,
+ainda é reflexo do dos acessos de</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/45-3
+00:07:24.668 --> 00:07:25.503
+<v Felipe Viana de Almeida>setembro.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/46-0
+00:07:26.423 --> 00:07:29.303
+<v Felipe Viana de Almeida>Então, na intranet.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/47-0
+00:07:30.983 --> 00:07:31.063
+<v Felipe Viana de Almeida>And.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/48-0
+00:07:32.423 --> 00:07:37.687
+<v Felipe Viana de Almeida>Embora ela seja restrita ali somente para
+o servidor, mas ela tem essa quantidade,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/48-1
+00:07:37.687 --> 00:07:41.873
+<v Felipe Viana de Almeida>mais essa quantidade a mais de
+processamentos ali, de inscrições,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/48-2
+00:07:41.873 --> 00:07:46.186
+<v Felipe Viana de Almeida>de sorteios, de disparos de e-mail.
+O disparo de e-mail é via SMTP,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/48-3
+00:07:46.186 --> 00:07:48.343
+<v Felipe Viana de Almeida>mas é feito a solicitação em cada.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/49-0
+00:07:48.983 --> 00:07:54.284
+<v Felipe Viana de Almeida>Em cada item ali.
+E aí um outro produto grande que a gente</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/49-1
+00:07:54.284 --> 00:07:58.506
+<v Felipe Viana de Almeida>tem é aqui,
+o portal de educação é esse daqui,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/49-2
+00:07:58.506 --> 00:08:00.663
+<v Felipe Viana de Almeida>ele já é voltado para o.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/50-0
+00:08:01.863 --> 00:08:05.749
+<v Felipe Viana de Almeida>No público geral,
+esse ele é um acesso aberto,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/50-1
+00:08:05.749 --> 00:08:10.463
+<v Felipe Viana de Almeida>diferente da intranet,
+que precisa autenticar o usuário,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/50-2
+00:08:10.463 --> 00:08:16.583
+<v Felipe Viana de Almeida>precisa ser um servidor ou fazer parte da
+rede parceira aqui de educação.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/51-0
+00:08:17.143 --> 00:08:20.903
+<v Felipe Viana de Almeida>Já no caso do portal de educação,
+ele não tem,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/51-1
+00:08:20.903 --> 00:08:24.583
+<v Felipe Viana de Almeida>ele não necessita acesso para visualizar
+ele.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/51-2
+00:08:24.583 --> 00:08:31.143
+<v Felipe Viana de Almeida>A única coisa que precisa de acesso é na
+parte administrativa, mas já é bem mais,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/51-3
+00:08:31.143 --> 00:08:32.423
+<v Felipe Viana de Almeida>mais controlado.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/52-0
+00:08:32.743 --> 00:08:38.303
+<v Felipe Viana de Almeida>Só que a quantidade de acessos aqui é
+grande, principalmente em volta às aulas.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/52-1
+00:08:38.303 --> 00:08:41.709
+<v Felipe Viana de Almeida>Janeiro é janeiro e fevereiro.
+Tem muito acesso.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/52-2
+00:08:41.709 --> 00:08:46.643
+<v Felipe Viana de Almeida>É junho e julho também tem acesso,
+porque tem a questão do Recreio nas</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/52-3
+00:08:46.643 --> 00:08:48.103
+<v Felipe Viana de Almeida>férias. Tem também a.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/53-0
+00:08:48.503 --> 00:08:54.375
+<v Felipe Viana de Almeida>O segundo semestre aí, então,
+nesses períodos, costuma dar mais de.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/53-1
+00:08:54.375 --> 00:08:59.815
+<v Felipe Viana de Almeida>De 1000000 de acessos aí durante o mês,
+né? É e aí isso acaba.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/53-2
+00:08:59.815 --> 00:09:06.983
+<v Felipe Viana de Almeida>Isso tudo influencia também no na questão
+do banco, né? Então todos os bancos ali.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/54-0
+00:09:07.143 --> 00:09:10.668
+<v Felipe Viana de Almeida>São mais QR,
+eles estão dentro de um Maria DB e aí</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/54-1
+00:09:10.668 --> 00:09:15.644
+<v Felipe Viana de Almeida>todos os bancos estão dentro da mesma do
+mesmo servidor ali, né? Então,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/54-2
+00:09:15.644 --> 00:09:18.893
+<v Felipe Viana de Almeida>se se um serviço, se algum banco,
+por exemplo,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/54-3
+00:09:18.893 --> 00:09:22.902
+<v Felipe Viana de Almeida>se eu tenho um pico de acesso aqui no
+portal de educação,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/54-4
+00:09:22.902 --> 00:09:25.943
+<v Felipe Viana de Almeida>que às vezes acontece coisas do tipo
+assim,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/55-0
+00:09:26.903 --> 00:09:30.863
+<v Felipe Viana de Almeida>Aí uma notícia sobre algo da da educação
+no.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/56-0
+00:09:33.223 --> 00:09:37.270
+<v Felipe Viana de Almeida>Na no jornal ali, na hora do almoço,
+ali na Rede Globo.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/56-1
+00:09:37.270 --> 00:09:42.185
+<v Felipe Viana de Almeida>E aí isso gera uma enxurrada de acesso no
+site e, consequentemente,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/56-2
+00:09:42.185 --> 00:09:46.232
+<v Felipe Viana de Almeida>quanto mais acesso,
+mais recurso ele começa a utilizar.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/56-3
+00:09:46.232 --> 00:09:50.568
+<v Felipe Viana de Almeida>E aí começa os outros serviços,
+começa a ficar mais lentos,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/56-4
+00:09:50.568 --> 00:09:52.303
+<v Felipe Viana de Almeida>porque começam a perder.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/57-0
+00:09:52.903 --> 00:09:56.032
+<v Felipe Viana de Almeida>Recursos,
+a mesma coisa vale para a intranet.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/57-1
+00:09:56.032 --> 00:10:00.590
+<v Felipe Viana de Almeida>A intranet a gente teve,
+tem um produto novo que ele é incorporado</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/57-2
+00:10:00.590 --> 00:10:04.672
+<v Felipe Viana de Almeida>dentro da intranet,
+que é esse sistema que chamado talentos</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/57-3
+00:10:04.672 --> 00:10:08.550
+<v Felipe Viana de Almeida>de oportunidades,
+que aqui internamente a gente chama de</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/57-4
+00:10:08.550 --> 00:10:10.183
+<v Felipe Viana de Almeida>portal de oportunidades.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/58-0
+00:10:10.663 --> 00:10:17.819
+<v Felipe Viana de Almeida>Que ele serve para a Secretaria cadastrar
+vagas em abertos que eles têm dentro do</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/58-1
+00:10:17.819 --> 00:10:24.539
+<v Felipe Viana de Almeida>dos setores aí que a Secretaria tem,
+então o os servidores públicos que hoje</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/58-2
+00:10:24.539 --> 00:10:25.063
+<v Felipe Viana de Almeida>atuam.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/60-0
+00:10:25.383 --> 00:10:29.946
+<v Felipe Viana de Almeida>Em grande maioria em escolas,
+é tanto na parte de sendo professor,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/60-1
+00:10:29.946 --> 00:10:33.215
+<v Felipe Viana de Almeida>sendo na Secretaria ou coisa do tipo da
+escola.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/60-2
+00:10:33.215 --> 00:10:38.459
+<v Felipe Viana de Almeida>Eles têm essa oportunidade de trabalhar
+em outros setores, como por exemplo,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/60-3
+00:10:38.459 --> 00:10:40.503
+<v Felipe Viana de Almeida>a própria Cotique, que é quem.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/61-0
+00:10:40.903 --> 00:10:46.363
+<v Felipe Viana de Almeida>A gente, por onde a gente é contratado,
+né? Ou então as com,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/61-1
+00:10:46.363 --> 00:10:51.197
+<v Felipe Viana de Almeida>que é o cliente que a gente atende,
+ou tem os outros,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/61-2
+00:10:51.197 --> 00:10:57.463
+<v Felipe Viana de Almeida>outras outras divisões aí,
+e aí eles podem trabalhar alocados nessas.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/62-0
+00:10:58.023 --> 00:11:02.150
+<v Felipe Viana de Almeida>Nesses locais e não em escolas.
+Então é um portal que traz essas</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/62-1
+00:11:02.150 --> 00:11:05.642
+<v Felipe Viana de Almeida>oportunidades. Então,
+quando houve uma divulgação pelo</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/62-2
+00:11:05.642 --> 00:11:08.816
+<v Felipe Viana de Almeida>secretário,
+no qual ele mandou um comunicado para</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/62-3
+00:11:08.816 --> 00:11:12.308
+<v Felipe Viana de Almeida>todo mundo,
+várias pessoas acessaram ao mesmo tempo e,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/62-4
+00:11:12.308 --> 00:11:14.023
+<v Felipe Viana de Almeida>consequentemente, houve um.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/63-0
+00:11:15.143 --> 00:11:21.580
+<v Felipe Viana de Almeida>Um grande uso do banco ali começou a
+deixar os outros sistemas lentos,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/63-1
+00:11:21.580 --> 00:11:26.748
+<v Felipe Viana de Almeida>começou a ter algumas quedas,
+alguns erros 503, 504 ali,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/63-2
+00:11:26.748 --> 00:11:30.103
+<v Felipe Viana de Almeida>porque o banco estava sobrecarregado.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/64-0
+00:11:31.463 --> 00:11:39.211
+<v Felipe Viana de Almeida>e caindo né E aí consequentemente
+derrubava os outros serviços E aí o</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/64-1
+00:11:39.211 --> 00:11:47.623
+<v Felipe Viana de Almeida>cliente obviamente é acionava a gente né
+falando da o site caiu tudo mais e</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/65-0
+00:11:48.103 --> 00:11:50.898
+<v Felipe Viana de Almeida>E foi,
+e foram acho que mais ou menos umas 2</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/65-1
+00:11:50.898 --> 00:11:54.253
+<v Felipe Viana de Almeida>semanas assim,
+com bastante queda que foi acontecendo</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/65-2
+00:11:54.253 --> 00:11:58.105
+<v Felipe Viana de Almeida>justamente por por esses excessos de uso
+ali do dos recursos.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/65-3
+00:11:58.105 --> 00:12:02.019
+<v Felipe Viana de Almeida>E aí toda hora o sistema caiu,
+toda a gente acordava de manhã,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/65-4
+00:12:02.019 --> 00:12:05.623
+<v Felipe Viana de Almeida>era uma mensagem chegando,
+falando que algum portal caiu.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/66-0
+00:12:06.023 --> 00:12:11.799
+<v Felipe Viana de Almeida>E aí a gente ia testar os outros,
+via que começava um efeito em cascata e</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/66-1
+00:12:11.799 --> 00:12:17.731
+<v Felipe Viana de Almeida>começava a cair vários de uma vez.
+Uma ação recente que a gente aplicou foi</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/66-2
+00:12:17.731 --> 00:12:22.103
+<v Felipe Viana de Almeida>a utilização de cache aqui.
+A gente não utilizava, mas.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/67-0
+00:12:22.583 --> 00:12:28.840
+<v Felipe Viana de Almeida>Fez a aplicação de cache aqui,
+então isso da ajudou a otimizar um pouco,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/67-1
+00:12:28.840 --> 00:12:33.811
+<v Felipe Viana de Almeida>mas foi uma otimização inicial ali,
+um primeiro trabalho.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/67-2
+00:12:33.811 --> 00:12:38.183
+<v Felipe Viana de Almeida>E aí a ideia até acho que até com a sua
+chegada é.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/68-0
+00:12:38.503 --> 00:12:44.155
+<v Felipe Viana de Almeida>Era justamente melhorar esse trabalho ali,
+trazer novas, novas visões,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/68-1
+00:12:44.155 --> 00:12:49.728
+<v Felipe Viana de Almeida>melhorias ali na arquitetura,
+para que a gente consiga consumir menos</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/68-2
+00:12:49.728 --> 00:12:53.709
+<v Felipe Viana de Almeida>recursos e consiga,
+quando tiver esses picos ali,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/68-3
+00:12:53.709 --> 00:12:54.983
+<v Felipe Viana de Almeida>fazer com que o.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/69-0
+00:12:55.303 --> 00:12:59.808
+<v Felipe Viana de Almeida>O sistema de conta, né?
+E aí então esses 2 são os principais que</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/69-1
+00:12:59.808 --> 00:13:03.828
+<v Felipe Viana de Almeida>mais tem acesso.
+E aí a gente tem outros sistemas que que</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/69-2
+00:13:03.828 --> 00:13:08.263
+<v Felipe Viana de Almeida>não tem tanto acesso,
+mas também tem sua importância, né? Como,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/69-3
+00:13:08.263 --> 00:13:10.343
+<v Felipe Viana de Almeida>por exemplo, o acervo digital.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/70-0
+00:13:11.863 --> 00:13:18.636
+<v Felipe Viana de Almeida>Que é que é um sistema que que ele
+digitaliza aqui é um sistema que onde é</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/70-1
+00:13:18.636 --> 00:13:24.777
+<v Felipe Viana de Almeida>ele traz todas as coisas do aqui da
+Secretaria de educação de forma</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/70-2
+00:13:24.777 --> 00:13:26.583
+<v Felipe Viana de Almeida>digitalizada, então.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/71-0
+00:13:27.383 --> 00:13:31.264
+<v Felipe Viana de Almeida>Traz desde materiais aqui como o
+currículo da cidade,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/71-1
+00:13:31.264 --> 00:13:37.085
+<v Felipe Viana de Almeida>as apostilas que os alunos usam em aula,
+até contrato de licitações aqui. Então,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/71-2
+00:13:37.085 --> 00:13:42.188
+<v Felipe Viana de Almeida>todos os documentos que a Secretaria tem,
+eles são digitalizados e são</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/71-3
+00:13:42.188 --> 00:13:45.063
+<v Felipe Viana de Almeida>disponibilizados aqui no acervo digital.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/72-0
+00:13:46.263 --> 00:13:46.303
+<v Felipe Viana de Almeida>Uh</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/73-0
+00:13:47.303 --> 00:13:52.568
+<v Felipe Viana de Almeida>Com acesso público aqui também,
+a gente também tem o portal do CEUs.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/73-1
+00:13:52.568 --> 00:13:57.299
+<v Felipe Viana de Almeida>E aí o CEUs são unidades aqui que é
+diferente de escolas, né?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/73-2
+00:13:57.299 --> 00:14:02.183
+<v Felipe Viana de Almeida>Escola geralmente é mais voltado ali só
+para a parte de ensino.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/74-0
+00:14:02.663 --> 00:14:07.966
+<v Felipe Viana de Almeida>Já os CEUs,
+eles são voltados para também para ensino.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/74-1
+00:14:07.966 --> 00:14:12.884
+<v Felipe Viana de Almeida>Tem CEUs que tem é MA,
+tem CEUs que tem faculdade,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/74-2
+00:14:12.884 --> 00:14:17.223
+<v Felipe Viana de Almeida>é tem CEU que tem ensino fundamental,
+mas o.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/75-0
+00:14:17.623 --> 00:14:22.074
+<v Felipe Viana de Almeida>O grande, o grande,
+a grande ideia do do dos céus é oferecer</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/75-1
+00:14:22.074 --> 00:14:26.307
+<v Felipe Viana de Almeida>cursos extracurriculares, né? São,
+por exemplo, tem self,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/75-2
+00:14:26.307 --> 00:14:30.904
+<v Felipe Viana de Almeida>alguns céus tem piscina,
+então eles oferecem aulas de natação,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/75-3
+00:14:30.904 --> 00:14:32.583
+<v Felipe Viana de Almeida>aula de dança, aula de.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/76-0
+00:14:32.903 --> 00:14:36.365
+<v Felipe Viana de Almeida>De canto,
+várias coisas aqui na época do Recreio,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/76-1
+00:14:36.365 --> 00:14:42.111
+<v Felipe Viana de Almeida>nas férias, eles oferecem cursos rápidos,
+atividades no final do ano e acho que no</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/76-2
+00:14:42.111 --> 00:14:46.127
+<v Felipe Viana de Almeida>meio do ano também durante esse período
+que não tem aula,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/76-3
+00:14:46.127 --> 00:14:48.343
+<v Felipe Viana de Almeida>eles liberam as piscinas para o.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/77-0
+00:14:48.743 --> 00:14:52.791
+<v Felipe Viana de Almeida>Para o uso público ali,
+então todo mundo pode utilizar as</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/77-1
+00:14:52.791 --> 00:14:56.281
+<v Felipe Viana de Almeida>piscinas, né?
+E aí a gente tem uns outros portais</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/77-2
+00:14:56.281 --> 00:14:59.631
+<v Felipe Viana de Almeida>menores,
+alguns que a gente está desenvolvendo,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/77-3
+00:14:59.631 --> 00:15:02.423
+<v Felipe Viana de Almeida>como o rolê agroecológico, que ele está.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/78-0
+00:15:04.023 --> 00:15:05.863
+<v Felipe Viana de Almeida>Está em desenvolvimento.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/79-0
+00:15:07.383 --> 00:15:09.703
+<v Felipe Viana de Almeida>É, tem também.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/80-0
+00:15:15.383 --> 00:15:15.543
+<v Felipe Viana de Almeida>Okay.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/81-0
+00:15:17.143 --> 00:15:21.825
+<v Felipe Viana de Almeida>Agora me fugiu todos os nomes,
+mas tem mais alguns que só que aí os</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/81-1
+00:15:21.825 --> 00:15:27.126
+<v Felipe Viana de Almeida>acessos já são infinitamente menores
+comparados com a intranet e o portal de</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/81-2
+00:15:27.126 --> 00:15:30.638
+<v Felipe Viana de Almeida>educação.
+O portal dos Santos também tem uma certa</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/81-3
+00:15:30.638 --> 00:15:33.943
+<v Felipe Viana de Almeida>quantidade de acessos aí,
+mas também não é tão.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/82-0
+00:15:34.823 --> 00:15:37.783
+<v Felipe Viana de Almeida>Tão alto quanto os outros 2 aí.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/83-0
+00:15:39.223 --> 00:15:45.863
+<v Felipe Viana de Almeida>E bom, em resumo, é isso.
+Se você quiser perguntar alguma coisa aí.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/84-0
+00:15:46.423 --> 00:15:51.389
+<v Ronaldo Robledo Mendes De Souza>Quero sim, é hoje aí, o Felipe,
+eu vi você questionando, aí é,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/84-1
+00:15:51.389 --> 00:15:56.987
+<v Ronaldo Robledo Mendes De Souza>me corri se eu estiver errado,
+eu vi você questionando sobre a questão</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/84-2
+00:15:56.987 --> 00:16:02.663
+<v Ronaldo Robledo Mendes De Souza>de número de acessos. É isso no portais.
+A gente tem tido problemas de.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/85-0
+00:16:03.143 --> 00:16:05.303
+<v Ronaldo Robledo Mendes De Souza>De sobrecarga de acesso.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/88-0
+00:16:06.023 --> 00:16:10.718
+<v Felipe Viana de Almeida>Então é igual eu falei no dia a dia, não.
+Ele até que se mantém igual.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/86-0
+00:16:08.703 --> 00:16:09.063
+<v Ronaldo Robledo Mendes De Souza>Mhm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/88-1
+00:16:10.718 --> 00:16:14.819
+<v Felipe Viana de Almeida>Hoje mesmo a gente estava,
+estava conversando com o DBA aqui,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/88-2
+00:16:14.819 --> 00:16:20.242
+<v Felipe Viana de Almeida>com o Jardin. E o acesso ele está agora,
+ele está estável. Ele está, por exemplo,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/87-0
+00:16:15.223 --> 00:16:15.823
+<v Ronaldo Robledo Mendes De Souza>Mm-hmm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/88-3
+00:16:20.242 --> 00:16:22.623
+<v Felipe Viana de Almeida>o uso de banco ali, ele está em 30%.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/89-0
+00:16:23.623 --> 00:16:29.976
+<v Felipe Viana de Almeida>Mas quando a gente teve esses picos,
+ele chegava, ele passava de 90, batia 95,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/89-1
+00:16:29.976 --> 00:16:36.409
+<v Felipe Viana de Almeida>99%. Tipo, a gente tem 32 GB de RAM,
+chegava a bater 31 ponto alguma coisa, né?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/89-2
+00:16:36.409 --> 00:16:39.063
+<v Felipe Viana de Almeida>E aí uma questão que eu acho que.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/92-0
+00:16:39.223 --> 00:16:43.316
+<v Felipe Viana de Almeida>Pega, o que acontece?
+Como a gente utiliza WordPress? WordPress,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/92-1
+00:16:43.316 --> 00:16:48.479
+<v Felipe Viana de Almeida>ele basicamente é um sistema baseado em
+consulta. Tudo o que ele cria é consulta.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/90-0
+00:16:46.743 --> 00:16:47.343
+<v Ronaldo Robledo Mendes De Souza>Mm-hmm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/92-2
+00:16:48.479 --> 00:16:51.943
+<v Felipe Viana de Almeida>Se ele cria uma página,
+ele está fazendo uma consulta.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/91-0
+00:16:52.343 --> 00:16:52.943
+<v Ronaldo Robledo Mendes De Souza>Mm-hmm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/95-0
+00:16:53.023 --> 00:16:56.549
+<v Felipe Viana de Almeida>Se você está acessando o admin,
+ele está fazendo uma consulta.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/95-1
+00:16:56.549 --> 00:16:59.852
+<v Felipe Viana de Almeida>Tudo é consulta,
+porque a gente não tem páginas estáticas.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/93-0
+00:16:57.943 --> 00:16:58.343
+<v Ronaldo Robledo Mendes De Souza>Cert.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/95-2
+00:16:59.852 --> 00:17:03.098
+<v Felipe Viana de Almeida>Todas as páginas do WordPress,
+elas são dinâmicas. Então,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/95-3
+00:17:03.098 --> 00:17:06.736
+<v Felipe Viana de Almeida>quando eu estou acessando essa página
+aqui, ele vai até o banco,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/94-0
+00:17:03.143 --> 00:17:03.383
+<v Ronaldo Robledo Mendes De Souza>Mm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/95-4
+00:17:06.736 --> 00:17:10.263
+<v Felipe Viana de Almeida>ele vai buscar qual que é o título,
+qual que é o conteúdo que.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/96-0
+00:17:10.543 --> 00:17:15.917
+<v Felipe Viana de Almeida>Que está salvo lá no banco,
+aí ele vai fazer o select para ver quais</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/96-1
+00:17:15.917 --> 00:17:21.760
+<v Felipe Viana de Almeida>foram essas publicações aqui que foram
+cadastradas para trazer a listagem,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/96-2
+00:17:21.760 --> 00:17:26.823
+<v Felipe Viana de Almeida>vai buscar as informações dessas
+informações, então o WordPress.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/97-0
+00:17:27.143 --> 00:17:29.303
+<v Felipe Viana de Almeida>Ele é basicamente orientado a consulta.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/99-0
+00:17:30.423 --> 00:17:33.638
+<v Felipe Viana de Almeida>É então tudo. Então,
+se a gente tem um pico de acesso,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/99-1
+00:17:33.638 --> 00:17:37.146
+<v Felipe Viana de Almeida>imagina que, sei lá,
+vem um pico de acesso de, por exemplo,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/99-2
+00:17:37.146 --> 00:17:40.653
+<v Felipe Viana de Almeida>300000 pessoas de uma vez.
+Imagina que ele vai fazer 300000</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/98-0
+00:17:39.223 --> 00:17:39.823
+<v Ronaldo Robledo Mendes De Souza>Mm-hmm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/99-3
+00:17:40.653 --> 00:17:42.583
+<v Felipe Viana de Almeida>consultas para montar uma página.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/100-0
+00:17:43.623 --> 00:17:47.957
+<v Felipe Viana de Almeida>E se essas pessoas começam a navegar,
+são mais consultas que vai fazendo,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/100-1
+00:17:47.957 --> 00:17:50.183
+<v Felipe Viana de Almeida>mas então vai vai crescendo, entendeu?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/101-0
+00:17:49.943 --> 00:17:54.039
+<v Ronaldo Robledo Mendes De Souza>Esses esses gargalos que a gente tem hoje,
+no caso é no caso,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/101-1
+00:17:54.039 --> 00:17:59.391
+<v Ronaldo Robledo Mendes De Souza>então não seria é no acesso de hospedagem,
+seria mais questão de banco de dados,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/101-2
+00:17:59.391 --> 00:18:04.743
+<v Ronaldo Robledo Mendes De Souza>seria ele ter que fazer esse tanto de
+consulta no sistema, no banco de dados ou.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/102-0
+00:18:05.143 --> 00:18:07.183
+<v Ronaldo Robledo Mendes De Souza>or Felipe Pereira, to internet.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/103-0
+00:18:07.783 --> 00:18:08.183
+<v Felipe Viana de Almeida>É.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/105-0
+00:18:08.503 --> 00:18:11.846
+<v Ronaldo Robledo Mendes De Souza>Seria a quantidade de requisições que ele
+executa hoje no banco de dados,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/105-1
+00:18:11.846 --> 00:18:12.343
+<v Ronaldo Robledo Mendes De Souza>não é isso?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/108-0
+00:18:12.823 --> 00:18:15.922
+<v Felipe Viana de Almeida>Isso, exatamente. Porque aí, dependendo,
+por exemplo,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/106-0
+00:18:15.223 --> 00:18:15.823
+<v Ronaldo Robledo Mendes De Souza>Mm-hmm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/108-1
+00:18:15.922 --> 00:18:18.676
+<v Felipe Viana de Almeida>aí tem algumas consultas que elas são um
+pouco,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/108-2
+00:18:18.676 --> 00:18:22.808
+<v Felipe Viana de Almeida>e aí é isso que eu estou te falando,
+algumas consultas num determinado,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/108-3
+00:18:22.808 --> 00:18:25.849
+<v Felipe Viana de Almeida>num princípio,
+elas funcionam bem quando ela começa,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/108-4
+00:18:25.849 --> 00:18:28.891
+<v Felipe Viana de Almeida>quando eu começo a crescer a quantidade
+de conteúdo,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/108-5
+00:18:28.891 --> 00:18:31.703
+<v Felipe Viana de Almeida>as minhas consultas começam a ficar mais
+lentas.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/107-0
+00:18:29.463 --> 00:18:29.823
+<v Ronaldo Robledo Mendes De Souza>Mhm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/109-0
+00:18:31.783 --> 00:18:33.103
+<v Ronaldo Robledo Mendes De Souza>Sim, com certeza.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/110-0
+00:18:33.543 --> 00:18:37.445
+<v Felipe Viana de Almeida>Então, então a consulta fica mais lenta.
+Imagina que eu estou recebendo um acesso,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/110-1
+00:18:37.445 --> 00:18:38.903
+<v Felipe Viana de Almeida>minha consulta está mais lenta.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/112-0
+00:18:39.983 --> 00:18:42.790
+<v Felipe Viana de Almeida>Então,
+cada vez que a consulta ficar mais lenta,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/112-1
+00:18:42.790 --> 00:18:46.228
+<v Felipe Viana de Almeida>menos acesso assim,
+o sistema vai aguentando porque ela vai</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/112-2
+00:18:46.228 --> 00:18:49.780
+<v Felipe Viana de Almeida>ficando mais pesada.
+Então a gente também está fazendo alguns</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/111-0
+00:18:47.463 --> 00:18:47.863
+<v Ronaldo Robledo Mendes De Souza>Sim.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/112-3
+00:18:49.780 --> 00:18:54.191
+<v Felipe Viana de Almeida>trabalhos de otimização de consulta.
+É começamos ali com o cache também para</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/112-4
+00:18:54.191 --> 00:18:55.223
+<v Felipe Viana de Almeida>evitar justamente.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/113-0
+00:18:55.543 --> 00:18:58.743
+<v Felipe Viana de Almeida>Diminuir essa quantidade.
+Mas é igual eu falei,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/113-1
+00:18:58.743 --> 00:19:02.209
+<v Felipe Viana de Almeida>foi só um trabalho que a gente fez
+baseado no olha,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/113-2
+00:19:02.209 --> 00:19:06.943
+<v Felipe Viana de Almeida>os negócio está pegando fogo aqui,
+a gente precisa fazer uma ação para</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/113-3
+00:19:06.943 --> 00:19:07.943
+<v Felipe Viana de Almeida>resolver agora.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/114-0
+00:19:08.983 --> 00:19:15.143
+<v Felipe Viana de Almeida>Então foram feitas algumas coisas assim
+de modo rápido e que só para ajudar a</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/114-1
+00:19:15.143 --> 00:19:19.960
+<v Felipe Viana de Almeida>diminuir num primeiro momento.
+E a ideia agora é justamente,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/114-2
+00:19:19.960 --> 00:19:25.093
+<v Felipe Viana de Almeida>tanto é que a gente vai,
+a gente está meio que pausando a sprint</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/114-3
+00:19:25.093 --> 00:19:27.463
+<v Felipe Viana de Almeida>na questão de desenvolvimento.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/115-0
+00:19:27.823 --> 00:19:32.305
+<v Felipe Viana de Almeida>Para fazer um pouco uma sprint voltada
+mais nessa parte de melhorias,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/115-1
+00:19:32.305 --> 00:19:35.443
+<v Felipe Viana de Almeida>de ajuste na arquitetura,
+melhoria em consultas,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/115-2
+00:19:35.443 --> 00:19:39.413
+<v Felipe Viana de Almeida>talvez trabalhar melhor com cache,
+talvez fazer uma pesquisa,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/115-3
+00:19:39.413 --> 00:19:42.423
+<v Felipe Viana de Almeida>ver se a gente não pode também aplicar um
+CDN.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/117-0
+00:19:42.663 --> 00:19:47.248
+<v Felipe Viana de Almeida>Principalmente nos posts,
+para evitar essa carga no servidor.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/116-0
+00:19:44.463 --> 00:19:44.823
+<v Ronaldo Robledo Mendes De Souza>Mhm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/117-1
+00:19:47.248 --> 00:19:53.016
+<v Felipe Viana de Almeida>Então a gente está justamente com esse
+desafio agora de tentar otimizar essas</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/117-2
+00:19:53.016 --> 00:19:57.601
+<v Felipe Viana de Almeida>coisas para melhorar.
+E justamente isso é já melhorar o que a</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/117-3
+00:19:57.601 --> 00:20:00.263
+<v Felipe Viana de Almeida>gente tenta manter. A gente tem uma.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/118-0
+00:20:00.503 --> 00:20:03.069
+<v Felipe Viana de Almeida>Quando não tem esses Picos,
+está numa média boa,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/118-1
+00:20:03.069 --> 00:20:06.263
+<v Felipe Viana de Almeida>mas se a gente puder melhorar e otimizar
+recursos perfeitos.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/119-0
+00:20:05.623 --> 00:20:09.643
+<v Ronaldo Robledo Mendes De Souza>Qual que é o qual que é o período de
+sazonalidade disso? O Felipe,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/119-1
+00:20:09.643 --> 00:20:12.583
+<v Ronaldo Robledo Mendes De Souza>qual que é o período de pico aí que a
+gente tem?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/120-0
+00:20:19.383 --> 00:20:19.543
+<v Ronaldo Robledo Mendes De Souza>Okay.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/122-0
+00:20:19.703 --> 00:20:23.595
+<v Felipe Viana de Almeida>fala assim, eu quero,
+quero divulgar isso daqui,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/121-0
+00:20:22.903 --> 00:20:23.503
+<v Ronaldo Robledo Mendes De Souza>Mm-hmm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/122-1
+00:20:23.595 --> 00:20:27.407
+<v Felipe Viana de Almeida>porque como a gente indo um pouco mais a
+fundo,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/122-2
+00:20:27.407 --> 00:20:30.981
+<v Felipe Viana de Almeida>mas saindo um pouco mais da parte de
+código,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/122-3
+00:20:30.981 --> 00:20:36.303
+<v Felipe Viana de Almeida>indo mais para a parte de negócios,
+a gente trabalha com política.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/123-0
+00:20:36.543 --> 00:20:37.503
+<v Felipe Viana de Almeida>Night sir to mock.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/124-0
+00:20:37.063 --> 00:20:37.463
+<v Ronaldo Robledo Mendes De Souza>Sim.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/126-0
+00:20:38.863 --> 00:20:42.623
+<v Felipe Viana de Almeida>Então, professor,
+quando for perto de eleição,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/126-1
+00:20:42.623 --> 00:20:48.063
+<v Felipe Viana de Almeida>até no período que pode, o secretário,
+o prefeito vai querer, tipo,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/126-2
+00:20:48.063 --> 00:20:49.903
+<v Felipe Viana de Almeida>é vender seu peixe ali.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/127-0
+00:20:50.343 --> 00:20:50.863
+<v Ronaldo Robledo Mendes De Souza>Go ahead.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/128-0
+00:20:51.583 --> 00:20:55.439
+<v Felipe Viana de Almeida>Então pode ser que, cara,
+às vezes o que já aconteceu é,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/128-1
+00:20:55.439 --> 00:21:01.054
+<v Felipe Viana de Almeida>às vezes você está almoçando e está com o
+jornal ligado e está aparece uma notícia</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/128-2
+00:21:01.054 --> 00:21:02.543
+<v Felipe Viana de Almeida>ali falando do portal.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/129-0
+00:21:03.903 --> 00:21:06.600
+<v Felipe Viana de Almeida>Você fala, putz, cara,
+e aí quando você volta,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/129-1
+00:21:06.600 --> 00:21:09.699
+<v Felipe Viana de Almeida>você já vê que o portal veio uma
+enxurrada de e tipo,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/129-2
+00:21:09.699 --> 00:21:13.774
+<v Felipe Viana de Almeida>aí às vezes eles até chegou,
+a gente até chegou a já falar coisa sobre</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/129-3
+00:21:13.774 --> 00:21:16.758
+<v Felipe Viana de Almeida>isso, tipo gente,
+quando vocês forem divulgar isso,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/129-4
+00:21:16.758 --> 00:21:19.743
+<v Felipe Viana de Almeida>avisa a gente antes pra gente ficar de
+sobre aviso.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/131-0
+00:21:19.903 --> 00:21:23.676
+<v Felipe Viana de Almeida>Às vezes aumentar a quantidade de pods
+aqui para o servidor aguentar,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/131-1
+00:21:23.676 --> 00:21:27.934
+<v Felipe Viana de Almeida>às vezes se precisar por um pouco mais de
+memória temporariamente ali para dar</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/131-2
+00:21:27.934 --> 00:21:30.953
+<v Felipe Viana de Almeida>conta dessa quantidade,
+pelo menos para avisar a gente,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/130-0
+00:21:28.903 --> 00:21:29.383
+<v Ronaldo Robledo Mendes De Souza>Mhm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/131-3
+00:21:30.953 --> 00:21:35.211
+<v Felipe Viana de Almeida>para a gente se preparar. Então, assim,
+às vezes eles avisam, às vezes é isso,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/131-4
+00:21:35.211 --> 00:21:37.583
+<v Felipe Viana de Almeida>tipo, você está almoçando,
+o cara vai lá e.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/132-0
+00:21:38.223 --> 00:21:41.263
+<v Felipe Viana de Almeida>E divulga, às vezes você fica, cara,
+6 meses sem ter nada.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/134-0
+00:21:42.223 --> 00:21:45.810
+<v Felipe Viana de Almeida>Entendeu?
+Aí algumas racionalidades a gente conhece,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/134-1
+00:21:45.810 --> 00:21:49.466
+<v Felipe Viana de Almeida>igual eu falei, por exemplo,
+começo do ano tem muito.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/134-2
+00:21:49.466 --> 00:21:52.715
+<v Felipe Viana de Almeida>O portal de educação começa a ter muito
+acesso,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/134-3
+00:21:52.715 --> 00:21:58.063
+<v Felipe Viana de Almeida>porque o pessoal começa a buscar muito
+sobre é vagas, é começa a buscar sobre.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/133-0
+00:21:55.623 --> 00:21:56.223
+<v Ronaldo Robledo Mendes De Souza>Mm-hmm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/135-0
+00:21:58.463 --> 00:22:02.999
+<v Felipe Viana de Almeida>É transporte escolar sobre leite. Então,
+tipo em janeiro, cara,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/135-1
+00:22:02.999 --> 00:22:08.740
+<v Felipe Viana de Almeida>chega a passar de 1 milhão de acessos.
+Aí já chegou a bater 2 milhões e pouco aí</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/135-2
+00:22:08.740 --> 00:22:14.623
+<v Felipe Viana de Almeida>de acesso durante o mês por conta disso.
+E o meio do ano acontece muito pela parte</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/135-3
+00:22:14.623 --> 00:22:16.183
+<v Felipe Viana de Almeida>do Recreio nas férias.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/136-0
+00:22:17.023 --> 00:22:21.769
+<v Felipe Viana de Almeida>Então eles divulgam notícias e tudo mais,
+então começa a ter esse pico.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/136-1
+00:22:21.769 --> 00:22:26.186
+<v Felipe Viana de Almeida>Então esses são sazonalidades que a gente
+conhece mais comum aqui.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/136-2
+00:22:26.186 --> 00:22:29.944
+<v Felipe Viana de Almeida>O restante é isso.
+Tem coisa que acontece que a gente só</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/136-3
+00:22:29.944 --> 00:22:31.263
+<v Felipe Viana de Almeida>fica sabendo depois.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/137-0
+00:22:31.463 --> 00:22:35.221
+<v Felipe Viana de Almeida>coisa que que eles avisam,
+às vezes avisa tipo assim, ó,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/137-1
+00:22:35.221 --> 00:22:38.187
+<v Felipe Viana de Almeida>daqui uma hora ou ou ou então fala assim,
+ó,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/137-2
+00:22:38.187 --> 00:22:43.066
+<v Felipe Viana de Almeida>nesse momento o secretário está
+divulgando uma coisa aqui. Então não tem,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/137-3
+00:22:43.066 --> 00:22:46.560
+<v Felipe Viana de Almeida>dependendo da coisa,
+não tem uma sazonalidade certa,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/137-4
+00:22:46.560 --> 00:22:48.143
+<v Felipe Viana de Almeida>algumas tem, outras não.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/138-0
+00:22:49.223 --> 00:22:58.421
+<v Ronaldo Robledo Mendes De Souza>É qual que seria hoje o Felipe,
+a dificuldade da gente transportar essas</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/138-1
+00:22:58.421 --> 00:23:01.823
+<v Ronaldo Robledo Mendes De Souza>páginas de Word para react?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/139-0
+00:23:04.943 --> 00:23:07.103
+<v Felipe Viana de Almeida>Cara, é.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/140-0
+00:23:08.383 --> 00:23:09.143
+<v Felipe Viana de Almeida>Um dos pontos.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/142-0
+00:23:10.383 --> 00:23:14.440
+<v Felipe Viana de Almeida>É, imagina que assim a gente tem.
+Imagina que o pessoal,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/142-1
+00:23:14.440 --> 00:23:20.205
+<v Felipe Viana de Almeida>imagina que esses produtos existem. É,
+eu estou aqui há pelo menos mais ou menos</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/142-2
+00:23:20.205 --> 00:23:20.703
+<v Felipe Viana de Almeida>7 anos.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/141-0
+00:23:21.103 --> 00:23:21.463
+<v Ronaldo Robledo Mendes De Souza>Mhm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/144-0
+00:23:21.903 --> 00:23:26.367
+<v Felipe Viana de Almeida>E eles já,
+uma parte deles já existiam antes de eu</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/144-1
+00:23:26.367 --> 00:23:31.706
+<v Felipe Viana de Almeida>chegar. E é assim,
+imagina que todo mundo já está acostumado</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/143-0
+00:23:26.543 --> 00:23:27.143
+<v Ronaldo Robledo Mendes De Souza>Mm-hmm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/144-2
+00:23:31.706 --> 00:23:35.733
+<v Felipe Viana de Almeida>com o WordPress,
+o seu modo de funcionamento,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/144-3
+00:23:35.733 --> 00:23:41.423
+<v Felipe Viana de Almeida>como cadastrar, como editar e tudo mais.
+E aí também a parte de.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/145-0
+00:23:42.143 --> 00:23:47.183
+<v Felipe Viana de Almeida>Da quantidade de conteúdos,
+então tem que imagina aquele o WordPress,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/145-1
+00:23:47.183 --> 00:23:53.087
+<v Felipe Viana de Almeida>ele cadastra de um determinado jeito no
+banco e aí você tem que fazer toda essa é</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/145-2
+00:23:53.087 --> 00:23:54.383
+<v Felipe Viana de Almeida>reconstrução para.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/147-0
+00:23:58.143 --> 00:24:02.417
+<v Felipe Viana de Almeida>Para outros formatos, né?
+Mas também existe uma alternativa que foi</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/147-1
+00:24:02.417 --> 00:24:06.943
+<v Felipe Viana de Almeida>até o que a gente havia levantado,
+que também existe a possibilidade de</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/147-2
+00:24:06.943 --> 00:24:11.720
+<v Felipe Viana de Almeida>separar entre o front e o back, sabe?
+A gente consegue manter o back end em</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/146-0
+00:24:08.463 --> 00:24:09.063
+<v Ronaldo Robledo Mendes De Souza>Mm-hmm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/147-3
+00:24:11.720 --> 00:24:13.983
+<v Felipe Viana de Almeida>WordPress, então para o cliente ali.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/148-0
+00:24:14.383 --> 00:24:19.218
+<v Felipe Viana de Almeida>Não ia fazer diferença ao modo que ele
+está cadastrando, está editando,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/148-1
+00:24:19.218 --> 00:24:24.793
+<v Felipe Viana de Almeida>porque ele trabalharia com o mesmo portal,
+mas a gente pode levar a parte de front</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/148-2
+00:24:24.793 --> 00:24:28.285
+<v Felipe Viana de Almeida>para o React,
+então deixar o PHP WordPress só com a</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/148-3
+00:24:28.285 --> 00:24:30.703
+<v Felipe Viana de Almeida>parte de gerenciamento de cadastros.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/149-0
+00:24:31.103 --> 00:24:36.838
+<v Felipe Viana de Almeida>E aí o WordPress já tem o suporte de API
+ali, de integração.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/149-1
+00:24:36.838 --> 00:24:43.794
+<v Felipe Viana de Almeida>A gente também pode customizar se
+precisar trazer coisas diferentes que o</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/149-2
+00:24:43.794 --> 00:24:45.863
+<v Felipe Viana de Almeida>próprio WordPress tem.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/150-0
+00:24:46.783 --> 00:24:51.616
+<v Felipe Viana de Almeida>E pode utilizar, por exemplo,
+o react para fazer a parte de front ali</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/150-1
+00:24:51.616 --> 00:24:51.823
+<v Felipe Viana de Almeida>de.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/151-0
+00:24:54.623 --> 00:24:58.861
+<v Felipe Viana de Almeida>De exibição, não sei se de repente,
+tipo assim, fazer a consulta,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/151-1
+00:24:58.861 --> 00:25:03.998
+<v Felipe Viana de Almeida>trazer todos os posts e manter ele em
+cache ali. E aí quando tiver atualização,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/151-2
+00:25:03.998 --> 00:25:08.300
+<v Felipe Viana de Almeida>forçar essas atualizações para que entre
+as novas publicações, né?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/151-3
+00:25:08.300 --> 00:25:11.383
+<v Felipe Viana de Almeida>É um caminho também que dá para a gente
+seguir.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/153-0
+00:25:12.503 --> 00:25:17.830
+<v Ronaldo Robledo Mendes De Souza>Entendi, entendi. É isso aí,
+vai ter que se estender essa conversa aí</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/153-1
+00:25:17.830 --> 00:25:21.939
+<v Ronaldo Robledo Mendes De Souza>para ver o que a gente consegue chegar,
+porque assim,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/153-2
+00:25:21.939 --> 00:25:28.103
+<v Ronaldo Robledo Mendes De Souza>é a OTIC tá migrando os produtos dela,
+tudo para react com backend e Python, né?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/152-0
+00:25:28.383 --> 00:25:28.983
+<v Felipe Viana de Almeida>Mm-hmm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/154-0
+00:25:28.743 --> 00:25:33.542
+<v Ronaldo Robledo Mendes De Souza>E mas fazer uma migração dessa grandeza
+aí para uma estrutura nova é bem</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/154-1
+00:25:33.542 --> 00:25:38.341
+<v Ronaldo Robledo Mendes De Souza>complicado, né? É bem complicado,
+porque a ideia é eles querem trabalhar</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/154-2
+00:25:38.341 --> 00:25:43.600
+<v Ronaldo Robledo Mendes De Souza>com micro serviço e pelo que eu vejo tem
+muita coisa feita já dentro do próprio</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/154-3
+00:25:43.600 --> 00:25:43.863
+<v Ronaldo Robledo Mendes De Souza>PHP.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/156-0
+00:25:45.103 --> 00:25:47.956
+<v Felipe Viana de Almeida>Tem bastante coisa e é um outro falando
+disso,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/156-1
+00:25:47.956 --> 00:25:52.570
+<v Felipe Viana de Almeida>um outro desafio também é que imagina que
+se a gente fizesse essa migração,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/156-2
+00:25:52.570 --> 00:25:56.395
+<v Felipe Viana de Almeida>seria meio que assim trocar a roda também
+com o carro andando,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/156-3
+00:25:56.395 --> 00:26:00.463
+<v Felipe Viana de Almeida>porque as inscrições vão continuar vindo,
+o pessoal vai continuar.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/155-0
+00:25:57.543 --> 00:25:58.343
+<v Ronaldo Robledo Mendes De Souza>Concorda?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/157-0
+00:26:00.783 --> 00:26:05.632
+<v Felipe Viana de Almeida>Cadastrando coisas e a depender,
+eles não vão querer tirar os portais do</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/157-1
+00:26:05.632 --> 00:26:10.149
+<v Felipe Viana de Almeida>ar porque é importante para eles que
+esteja, porque, como eu disse,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/157-2
+00:26:10.149 --> 00:26:15.663
+<v Felipe Viana de Almeida>aquilo é voltado para o público geral ali,
+então eles precisam consultar coisas e.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/158-0
+00:26:16.783 --> 00:26:19.994
+<v Felipe Viana de Almeida>Até eles mesmo,
+até os próprios funcionários precisam</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/158-1
+00:26:19.994 --> 00:26:23.442
+<v Felipe Viana de Almeida>consultar coisas ali diariamente,
+documentos e tudo mais.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/158-2
+00:26:23.442 --> 00:26:25.583
+<v Felipe Viana de Almeida>Então é um é um baita desafio assim.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/159-0
+00:26:26.023 --> 00:26:30.057
+<v Ronaldo Robledo Mendes De Souza>É um maior desafio, é,
+tem uma metodologia que a gente chama de</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/159-1
+00:26:30.057 --> 00:26:35.099
+<v Ronaldo Robledo Mendes De Souza>Arquitetura para fazer essa migração,
+mesmo com o carro andando em pedaços, né?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/159-2
+00:26:35.099 --> 00:26:37.809
+<v Ronaldo Robledo Mendes De Souza>Então,
+mas isso é um assunto a se discutir</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/159-3
+00:26:37.809 --> 00:26:40.961
+<v Ronaldo Robledo Mendes De Souza>depois.
+O que eu preciso aqui agora é o seguinte,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/159-4
+00:26:40.961 --> 00:26:44.743
+<v Ronaldo Robledo Mendes De Souza>Felipe, eu entendi aí a questão,
+como é que está o sistema?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/160-0
+00:26:45.303 --> 00:26:50.885
+<v Ronaldo Robledo Mendes De Souza>Se você puder me mandar,
+é o endereço das páginas aí que você me</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/160-1
+00:26:50.885 --> 00:26:56.467
+<v Ronaldo Robledo Mendes De Souza>mostrou e puder me mandar também o
+endereço dos repositórios. É,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/160-2
+00:26:56.467 --> 00:27:00.503
+<v Ronaldo Robledo Mendes De Souza>eu já agradeço. Outra coisa,
+você falou que é.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/161-0
+00:27:00.583 --> 00:27:02.503
+<v Ronaldo Robledo Mendes De Souza>É, está sem pior no momento, é isso?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/162-0
+00:27:03.743 --> 00:27:05.903
+<v Felipe Viana de Almeida>Não tem PO, é a Mônica.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/163-0
+00:27:05.943 --> 00:27:08.903
+<v Ronaldo Robledo Mendes De Souza>A Mônica não é para não ter que Mônica
+Verland.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/166-0
+00:27:07.983 --> 00:27:12.451
+<v Felipe Viana de Almeida>Mas eu acho que a parte que você precisa
+de roadmaps,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/164-0
+00:27:10.983 --> 00:27:11.223
+<v Ronaldo Robledo Mendes De Souza>More.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/166-1
+00:27:12.451 --> 00:27:18.988
+<v Felipe Viana de Almeida>mas quem vai ter vai ser o designer de
+serviço que vai ter isso. Mas, no caso,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/165-0
+00:27:15.463 --> 00:27:19.063
+<v Ronaldo Robledo Mendes De Souza>Design service, that uh-huh.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/166-2
+00:27:18.988 --> 00:27:24.863
+<v Felipe Viana de Almeida>o Jorge. Mas o Jorge, como ele está,
+ele veio agora para o nosso time.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/167-0
+00:27:25.183 --> 00:27:28.611
+<v Felipe Viana de Almeida>Ele está aqui,
+acho que o nosso filho deve estar,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/167-1
+00:27:28.611 --> 00:27:33.343
+<v Felipe Viana de Almeida>acho que nem 2 meses ainda.
+Talvez você precisa falar com a Tatiane.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/168-0
+00:27:34.503 --> 00:27:35.463
+<v Ronaldo Robledo Mendes De Souza>pera aí outro nome</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/169-0
+00:27:35.743 --> 00:27:39.536
+<v Felipe Viana de Almeida>É porque ela é quem era a nossa, nossa,
+ela tá a mais tempo,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/169-1
+00:27:39.536 --> 00:27:44.325
+<v Felipe Viana de Almeida>ela vai conhecer mais dos produtos.
+Ela tá fazendo a migração disso tudo com</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/169-2
+00:27:44.325 --> 00:27:49.051
+<v Felipe Viana de Almeida>o Jorge, mas como eu falei, é recente.
+Pode ser que o Jorge não tenha ainda</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/169-3
+00:27:49.051 --> 00:27:51.663
+<v Felipe Viana de Almeida>todas as respostas e a Tatiane teria mais.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/170-0
+00:27:52.223 --> 00:27:53.543
+<v Ronaldo Robledo Mendes De Souza>Tatiane do que ou Felipe?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/171-0
+00:27:54.063 --> 00:27:55.343
+<v Felipe Viana de Almeida>Tatiane Pinheiro.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/172-0
+00:27:55.943 --> 00:27:56.863
+<v Ronaldo Robledo Mendes De Souza>Johnny Pinheiro.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/173-0
+00:27:58.183 --> 00:27:58.503
+<v Ronaldo Robledo Mendes De Souza>All right.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/175-0
+00:27:59.623 --> 00:28:04.292
+<v Ronaldo Robledo Mendes De Souza>Pinheiro, eu preciso disso, o Jorge,
+até mesmo para a gente poder desenhar a</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/175-1
+00:28:04.292 --> 00:28:07.930
+<v Ronaldo Robledo Mendes De Souza>arquitetura dos novos serviços que vão
+ser feitos, correto?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/175-2
+00:28:07.930 --> 00:28:11.628
+<v Ronaldo Robledo Mendes De Souza>Verificar em que ponto nós estamos,
+verificar o que precisa,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/174-0
+00:28:09.823 --> 00:28:10.423
+<v Felipe Viana de Almeida>Mm-hmm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/175-3
+00:28:11.628 --> 00:28:14.903
+<v Ronaldo Robledo Mendes De Souza>o que está precisando ser feito,
+o que tem dentro de.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/176-0
+00:28:15.143 --> 00:28:18.389
+<v Ronaldo Robledo Mendes De Souza>do roadmap,
+até mesmo para a gente fazer o desenho</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/176-1
+00:28:18.389 --> 00:28:21.063
+<v Ronaldo Robledo Mendes De Souza>arquitetural das próximas funcionalidades.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/177-0
+00:28:25.183 --> 00:28:27.023
+<v Felipe Viana de Almeida>Eu já tô pegando Jack</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/178-0
+00:28:26.183 --> 00:28:30.252
+<v Ronaldo Robledo Mendes De Souza>E verificar e verificar.
+E depois se você puder me passar,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/178-1
+00:28:30.252 --> 00:28:33.701
+<v Ronaldo Robledo Mendes De Souza>o Felipe,
+pode fazer uma listagem simples aí, tá?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/178-2
+00:28:33.701 --> 00:28:36.873
+<v Ronaldo Robledo Mendes De Souza>Quais são as principais dores no sistema,
+né?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/178-3
+00:28:36.873 --> 00:28:40.943
+<v Ronaldo Robledo Mendes De Souza>Para a gente poder tentar ver se a gente
+acha uma solução.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/179-0
+00:28:41.383 --> 00:28:45.908
+<v Ronaldo Robledo Mendes De Souza>É arquitetural nesses gargalos.
+Você já me colocou aí a questão do número</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/179-1
+00:28:45.908 --> 00:28:49.578
+<v Ronaldo Robledo Mendes De Souza>de acessos e, mas se tiver outras,
+se você puder me mandar,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/179-2
+00:28:49.578 --> 00:28:53.247
+<v Ronaldo Robledo Mendes De Souza>você pode me mandar.
+Ele tá fazendo uma listagem e me manda</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/179-3
+00:28:53.247 --> 00:28:56.244
+<v Ronaldo Robledo Mendes De Souza>também,
+porque aí eu já coloco no documento e já</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/179-4
+00:28:56.244 --> 00:28:57.223
+<v Ronaldo Robledo Mendes De Souza>passo pra gente.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/180-0
+00:28:57.863 --> 00:29:01.823
+<v Ronaldo Robledo Mendes De Souza>É colocar na nossa linha de produção para
+trabalhar em cima disso.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/182-0
+00:29:06.223 --> 00:29:08.783
+<v Felipe Viana de Almeida>Então, sem problemas, posso fazer isso aí.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/181-0
+00:29:07.543 --> 00:29:08.183
+<v Ronaldo Robledo Mendes De Souza>Beleza?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/183-0
+00:29:09.463 --> 00:29:12.343
+<v Ronaldo Robledo Mendes De Souza>A que mais aqui?
+Deixa eu ver um negócio aqui.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/184-0
+00:29:14.023 --> 00:29:14.103
+<v Ronaldo Robledo Mendes De Souza>So.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/185-0
+00:29:16.343 --> 00:29:21.699
+<v Ronaldo Robledo Mendes De Souza>Tá, você me manda então os repositório,
+as URLs, você me manda então,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/185-1
+00:29:21.699 --> 00:29:23.383
+<v Ronaldo Robledo Mendes De Souza>por gentileza, beleza?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/186-0
+00:29:23.183 --> 00:29:25.583
+<v Felipe Viana de Almeida>Mando já estou, estou separando aqui,
+eu já vou.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/187-0
+00:29:25.703 --> 00:29:28.989
+<v Ronaldo Robledo Mendes De Souza>Tá, e com esses repositórios,
+eu vou fazer o seguinte,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/187-1
+00:29:28.989 --> 00:29:32.514
+<v Ronaldo Robledo Mendes De Souza>eu vou fazer um levantamento deles aqui,
+eu vou fazer uma,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/187-2
+00:29:32.514 --> 00:29:37.294
+<v Ronaldo Robledo Mendes De Souza>criar uma documentação inicial aqui,
+e aí eu vou entrar em contato com o Jorge,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/187-3
+00:29:37.294 --> 00:29:41.357
+<v Ronaldo Robledo Mendes De Souza>com a Tatiane, com o pessoal,
+para me pegar a respeito das próximas</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/187-4
+00:29:41.357 --> 00:29:44.823
+<v Ronaldo Robledo Mendes De Souza>tarefas, das próximas funcionalidades,
+dos requisitos aí.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/188-0
+00:29:45.023 --> 00:29:49.374
+<v Ronaldo Robledo Mendes De Souza>Para a gente colocar na documentação e
+depois eu apresentar para vocês a</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/188-1
+00:29:49.374 --> 00:29:53.547
+<v Ronaldo Robledo Mendes De Souza>documentação arquitetural de como ficou
+para a gente seguir com isso.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/188-2
+00:29:53.547 --> 00:29:58.257
+<v Ronaldo Robledo Mendes De Souza>E aí você me manda essa listagem que eu
+te pedi também a listagem das dores do</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/188-3
+00:29:58.257 --> 00:30:01.476
+<v Ronaldo Robledo Mendes De Souza>sistema e até mesmo a sugestão de
+melhorias de vocês,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/188-4
+00:30:01.476 --> 00:30:03.503
+<v Ronaldo Robledo Mendes De Souza>se quiser colocar também o Felipe.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/189-0
+00:30:03.583 --> 00:30:06.983
+<v Ronaldo Robledo Mendes De Souza>Está a sugestão de melhoria para mim
+colocar aqui no desenho arquitetural aqui.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/190-0
+00:30:07.583 --> 00:30:07.943
+<v Felipe Viana de Almeida>Mhm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/191-0
+00:30:08.423 --> 00:30:08.863
+<v Ronaldo Robledo Mendes De Souza>Beleza.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/192-0
+00:30:09.503 --> 00:30:10.143
+<v Felipe Viana de Almeida>Oh, beleza.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/194-0
+00:30:11.143 --> 00:30:16.423
+<v Ronaldo Robledo Mendes De Souza>Algo mais se você querer é complementar
+Felipe, algo mais, mais alguma situação?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/193-0
+00:30:12.143 --> 00:30:12.703
+<v Felipe Viana de Almeida>Will be not.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/195-0
+00:30:16.743 --> 00:30:19.532
+<v Felipe Viana de Almeida>Cara,
+isso é o que eu lembro no momento aí de</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/195-1
+00:30:19.532 --> 00:30:23.291
+<v Felipe Viana de Almeida>do assunto do Germano.
+Não sei se tem mais alguma outra coisa</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/195-2
+00:30:23.291 --> 00:30:24.383
+<v Felipe Viana de Almeida>que ele lembre aí.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/196-0
+00:30:24.623 --> 00:30:24.743
+<v Felipe Viana de Almeida>Two.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/198-0
+00:30:25.663 --> 00:30:28.712
+<v Germano Nunes da Silva>Eu também acho que são os pontos
+principais,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/198-1
+00:30:28.712 --> 00:30:34.133
+<v Germano Nunes da Silva>principalmente o que a gente tem sofrido,
+sofreu bastante, que judiou bastante,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/198-2
+00:30:34.133 --> 00:30:39.418
+<v Germano Nunes da Silva>foi realmente o uso do banco. E assim,
+como a gente não tem um controle muito</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/197-0
+00:30:35.703 --> 00:30:36.063
+<v Ronaldo Robledo Mendes De Souza>Mhm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/198-3
+00:30:39.418 --> 00:30:43.552
+<v Germano Nunes da Silva>fino do banco, assim,
+de logs e fica mais a cargo dos DBAs e</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/198-4
+00:30:43.552 --> 00:30:43.823
+<v Germano Nunes da Silva>tal.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/203-0
+00:30:44.023 --> 00:30:49.717
+<v Germano Nunes da Silva>Então a gente só até a informação que a
+gente tem é pequena sobre o pico de uso</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/203-1
+00:30:49.717 --> 00:30:54.415
+<v Germano Nunes da Silva>assim nessas nessas eventualidades,
+mas acho que também o Felipe.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/200-0
+00:30:51.023 --> 00:30:51.823
+<v Ronaldo Robledo Mendes De Souza>Entendi.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/203-2
+00:30:54.415 --> 00:30:57.263
+<v Germano Nunes da Silva>Abrangeu tudo aí do que a gente precisa.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/201-0
+00:30:54.623 --> 00:30:55.263
+<v Ronaldo Robledo Mendes De Souza>a gente não</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/204-0
+00:30:57.343 --> 00:31:01.567
+<v Ronaldo Robledo Mendes De Souza>No caso aí a gente não está trabalhando
+com nenhuma observabilidade, não é?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/204-1
+00:31:01.567 --> 00:31:05.569
+<v Ronaldo Robledo Mendes De Souza>O Felipe tem alguma questão de
+observabilidade implementada no sistema,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/204-2
+00:31:05.569 --> 00:31:05.903
+<v Ronaldo Robledo Mendes De Souza>não é?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/205-0
+00:31:06.303 --> 00:31:08.543
+<v Felipe Viana de Almeida>Eu acho que a gente tem,
+a gente tem o kibana.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/206-0
+00:31:08.783 --> 00:31:09.383
+<v Ronaldo Robledo Mendes De Souza>Mm-hmm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/208-0
+00:31:09.343 --> 00:31:16.710
+<v Felipe Viana de Almeida>Que é, ele fica monitorando ali,
+principalmente esses logs de erro ali ele</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/208-1
+00:31:16.710 --> 00:31:17.103
+<v Felipe Viana de Almeida>vai.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/209-0
+00:31:18.143 --> 00:31:22.929
+<v Felipe Viana de Almeida>Vai agrupando ali, traz alguns dados,
+mas nem sempre são muito úteis.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/209-1
+00:31:22.929 --> 00:31:28.468
+<v Felipe Viana de Almeida>Eu sei que o pessoal do banco tem alguma
+coisa, mas a gente igual Germano falou,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/209-2
+00:31:28.468 --> 00:31:33.460
+<v Felipe Viana de Almeida>a gente não tem muito acesso.
+Às vezes até quando acontece alguma coisa,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/209-3
+00:31:33.460 --> 00:31:34.623
+<v Felipe Viana de Almeida>é meio que assim.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/210-0
+00:31:35.423 --> 00:31:39.413
+<v Felipe Viana de Almeida>É, o banco está alto ali,
+está tendo umas consultas pesadas.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/210-1
+00:31:39.413 --> 00:31:42.488
+<v Felipe Viana de Almeida>E aí a gente fala, pô,
+mas que consulta que é?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/210-2
+00:31:42.488 --> 00:31:45.498
+<v Felipe Viana de Almeida>E nem sempre a gente consegue meio que
+assim.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/210-3
+00:31:45.498 --> 00:31:50.143
+<v Felipe Viana de Almeida>A resposta é o problema na aplicação que
+está com uma consulta pesada.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/211-0
+00:31:50.423 --> 00:31:53.836
+<v Felipe Viana de Almeida>Mas como eu falei para você,
+imagina que o WordPress,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/211-1
+00:31:53.836 --> 00:31:58.955
+<v Felipe Viana de Almeida>ele é baseado em consulta. Então, assim,
+qual consulta? Esse WordPress, ele faz,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/211-2
+00:31:58.955 --> 00:32:03.885
+<v Felipe Viana de Almeida>cara, uma quantidade grande de consultas,
+então fica até difícil para a gente</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/211-3
+00:32:03.885 --> 00:32:05.023
+<v Felipe Viana de Almeida>rastrear às vezes.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/212-0
+00:32:05.543 --> 00:32:09.096
+<v Felipe Viana de Almeida>É para descobrir qual consulta está mais
+pesada,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/212-1
+00:32:09.096 --> 00:32:15.043
+<v Felipe Viana de Almeida>qual está demorando ali para responder,
+porque a gente não tem muito acesso nessa</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/212-2
+00:32:15.043 --> 00:32:20.047
+<v Felipe Viana de Almeida>parte de monitoramento ali.
+Eu acho que até o não sei também nem até</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/212-3
+00:32:20.047 --> 00:32:22.223
+<v Felipe Viana de Almeida>em que ponto o pessoal tem de.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/213-0
+00:32:23.983 --> 00:32:26.856
+<v Felipe Viana de Almeida>Tem esse acesso que eu já cheguei a abrir
+e falei, pô,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/213-1
+00:32:26.856 --> 00:32:30.566
+<v Felipe Viana de Almeida>então você tem consultas pesadas?
+Lista para mim quais são para que eu</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/213-2
+00:32:30.566 --> 00:32:34.276
+<v Felipe Viana de Almeida>consiga mapear dentro do meu sistema da
+onde está vindo essa consulta,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/213-3
+00:32:34.276 --> 00:32:38.038
+<v Felipe Viana de Almeida>se eu consigo otimizar ou se é uma
+consulta que não tem muito para onde</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/213-4
+00:32:38.038 --> 00:32:40.232
+<v Felipe Viana de Almeida>correr.
+E é algo que a gente dificilmente</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/213-5
+00:32:40.232 --> 00:32:40.703
+<v Felipe Viana de Almeida>consegue.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/214-0
+00:32:41.343 --> 00:32:43.977
+<v Felipe Viana de Almeida>É,
+consegue essa resposta até quando a gente</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/214-1
+00:32:43.977 --> 00:32:47.079
+<v Felipe Viana de Almeida>estava tendo, teve uns picos aí,
+então uma consulta,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/214-2
+00:32:47.079 --> 00:32:51.294
+<v Felipe Viana de Almeida>a gente até recebeu ela assim,
+mas ela era uma consulta muito genérica,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/214-3
+00:32:51.294 --> 00:32:56.035
+<v Felipe Viana de Almeida>assim do WordPress, não tinha da onde,
+não tinha nem tipo que URL estava fazendo</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/214-4
+00:32:56.035 --> 00:32:58.143
+<v Felipe Viana de Almeida>a requisição para a gente conseguir.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/215-0
+00:32:58.223 --> 00:33:04.141
+<v Felipe Viana de Almeida>Pelo menos mapear da onde está vindo e a
+gente teve que sair caçando e fuçando e</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/215-1
+00:33:04.141 --> 00:33:09.183
+<v Felipe Viana de Almeida>fazendo a tentativa e erro até descobrir
+onde estava o problema ali.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/217-0
+00:33:10.223 --> 00:33:14.364
+<v Ronaldo Robledo Mendes De Souza>Tá tranquilo não entendi essa essa
+questão que você tá falando aí de todos</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/217-1
+00:33:14.364 --> 00:33:18.670
+<v Ronaldo Robledo Mendes De Souza>esses problemas que você tá falando aí
+Felipe não é só seu não tá a gente tem</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/216-0
+00:33:17.183 --> 00:33:17.543
+<v Felipe Viana de Almeida>Mhm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/217-2
+00:33:18.670 --> 00:33:23.087
+<v Ronaldo Robledo Mendes De Souza>vários outros problemas outros sistemas
+aqui que eles passam pela mesma questão</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/217-3
+00:33:23.087 --> 00:33:27.283
+<v Ronaldo Robledo Mendes De Souza>de de recurso né de recurso de infra de
+questão de observabilidade porque a</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/217-4
+00:33:27.283 --> 00:33:29.823
+<v Ronaldo Robledo Mendes De Souza>observabilidade agora você colocou aí a
+única</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/218-0
+00:33:29.863 --> 00:33:34.399
+<v Ronaldo Robledo Mendes De Souza>Coisa de log que nós temos aqui é os
+próprios logs que são feitos lá pelo</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/218-1
+00:33:34.399 --> 00:33:37.402
+<v Ronaldo Robledo Mendes De Souza>próprio,
+pelo próprio é pela própria Kubernetes,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/218-2
+00:33:37.402 --> 00:33:40.406
+<v Ronaldo Robledo Mendes De Souza>não é?
+Então eles são os únicos logs aqui que eu</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/218-3
+00:33:40.406 --> 00:33:43.103
+<v Ronaldo Robledo Mendes De Souza>vejo que tem alguns sistemas, não é?
+Então.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/219-0
+00:33:42.783 --> 00:33:46.429
+<v Felipe Viana de Almeida>É, e ainda para ajudar,
+a gente até acho que tinha acesso.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/219-1
+00:33:46.429 --> 00:33:49.210
+<v Felipe Viana de Almeida>Depois acho que a gente parou de ter
+acesso.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/219-2
+00:33:49.210 --> 00:33:52.857
+<v Felipe Viana de Almeida>Acho que eles tiraram da gente esse
+acesso aí, tipo assim,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/219-3
+00:33:52.857 --> 00:33:55.947
+<v Felipe Viana de Almeida>nem esse log mais a gente consegue ver,
+né? E aí,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/219-4
+00:33:55.947 --> 00:33:58.543
+<v Felipe Viana de Almeida>até por questões de segurança e tudo mais.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/222-0
+00:33:59.183 --> 00:34:02.993
+<v Felipe Viana de Almeida>A gente oculta os erros para exibir em
+tela ali, o próprio PHP,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/222-1
+00:34:02.993 --> 00:34:06.030
+<v Felipe Viana de Almeida>o WordPress também tem essa
+funcionalidade. Então,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/220-0
+00:34:03.343 --> 00:34:03.823
+<v Ronaldo Robledo Mendes De Souza>Sim.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/222-2
+00:34:06.030 --> 00:34:10.019
+<v Felipe Viana de Almeida>às vezes eu estou com erro,
+só que eu também não consigo ver aonde</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/222-3
+00:34:10.019 --> 00:34:12.937
+<v Felipe Viana de Almeida>que é o erro,
+porque eu não posso habilitar para</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/222-4
+00:34:12.937 --> 00:34:16.569
+<v Felipe Viana de Almeida>visualizar em tela,
+senão vai começar a mostrar aquele monte</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/221-0
+00:34:15.383 --> 00:34:15.743
+<v Ronaldo Robledo Mendes De Souza>Mhm.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/222-5
+00:34:16.569 --> 00:34:17.343
+<v Felipe Viana de Almeida>de coisa tal.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/224-0
+00:34:18.223 --> 00:34:20.143
+<v Ronaldo Robledo Mendes De Souza>E aí como é que faz drogasurte desse
+jeito?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/223-0
+00:34:18.303 --> 00:34:19.343
+<v Felipe Viana de Almeida>E aí?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/225-0
+00:34:20.943 --> 00:34:23.903
+<v Felipe Viana de Almeida>Cara, loucura.
+Tem hora que eu e o Germano aqui,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/225-1
+00:34:23.903 --> 00:34:27.950
+<v Felipe Viana de Almeida>a gente se vira nos 30 aqui,
+a gente tenta tipo, rodar localmente,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/225-2
+00:34:27.950 --> 00:34:31.272
+<v Felipe Viana de Almeida>aí habilita local,
+tenta ver se consegue achar o erro.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/225-3
+00:34:31.272 --> 00:34:36.044
+<v Felipe Viana de Almeida>Esses dias, cara, eu tive que fazer,
+que até pedi ajuda aqui no GPT para criar</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/225-4
+00:34:36.044 --> 00:34:38.823
+<v Felipe Viana de Almeida>um plugin que guardasse esses erros para
+mim.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/227-0
+00:34:39.263 --> 00:34:43.477
+<v Felipe Viana de Almeida>E eu consegui se visualizar dentro do
+Painel administrativo do WordPress,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/227-1
+00:34:43.477 --> 00:34:47.065
+<v Felipe Viana de Almeida>aí a gente armazenou,
+aí eu vi a fatal erro, foi na linha tal,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/226-0
+00:34:46.223 --> 00:34:46.903
+<v Ronaldo Robledo Mendes De Souza>Thank you.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/227-2
+00:34:47.065 --> 00:34:50.140
+<v Felipe Viana de Almeida>no arquivo tal.
+Foi tipo o jeito que eu consegui para</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/227-3
+00:34:50.140 --> 00:34:52.703
+<v Felipe Viana de Almeida>descobrir aonde estava o problema,
+entendeu?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/228-0
+00:34:53.343 --> 00:34:58.332
+<v Ronaldo Robledo Mendes De Souza>É, esse aí é um problema sério.
+Eu sou um defensor grande de trabalhar</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/228-1
+00:34:58.332 --> 00:35:02.127
+<v Ronaldo Robledo Mendes De Souza>com observabilidade,
+porque assim eu venho da área de</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/228-2
+00:35:02.127 --> 00:35:06.976
+<v Ronaldo Robledo Mendes De Souza>desenvolvimento, né? O Felipe,
+trabalhei com desenvolvimento durante</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/228-3
+00:35:06.976 --> 00:35:11.263
+<v Ronaldo Robledo Mendes De Souza>muitos anos e, cara,
+você dá manutenção no sistema, dá fazer</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/229-0
+00:35:11.503 --> 00:35:17.233
+<v Ronaldo Robledo Mendes De Souza>Togo chute aonde não tenho logs, cara,
+não tem uma observabilidade que você pode</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/229-1
+00:35:17.233 --> 00:35:22.539
+<v Ronaldo Robledo Mendes De Souza>acompanhamento de entrevistas, tudo.
+É pedir a Deus para me dizer onde que</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/229-2
+00:35:22.539 --> 00:35:27.208
+<v Ronaldo Robledo Mendes De Souza>está o erro aqui é difícil, sabe?
+Então assim, é esse é um ponto.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/229-3
+00:35:27.208 --> 00:35:28.623
+<v Ronaldo Robledo Mendes De Souza>Então assim, eu vou.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/230-0
+00:35:29.343 --> 00:35:33.012
+<v Ronaldo Robledo Mendes De Souza>Focar isso bem na documentação,
+principalmente quando eu for fazer a</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/230-1
+00:35:33.012 --> 00:35:35.884
+<v Ronaldo Robledo Mendes De Souza>apresentação, né?
+Focar isso e a questão dos recursos</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/230-2
+00:35:35.884 --> 00:35:39.341
+<v Ronaldo Robledo Mendes De Souza>também, certo? Então assim,
+então é igual eu falei, se tiver aí,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/230-3
+00:35:39.341 --> 00:35:43.436
+<v Ronaldo Robledo Mendes De Souza>você pode fazer uma listagem para mim,
+dos principais dores que você tem aí,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/230-4
+00:35:43.436 --> 00:35:47.584
+<v Ronaldo Robledo Mendes De Souza>que a gente colocar no sistema para a
+gente ver se consegue trabalhar em cima</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/230-5
+00:35:47.584 --> 00:35:47.903
+<v Ronaldo Robledo Mendes De Souza>disso.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/232-0
+00:35:50.383 --> 00:35:53.597
+<v Felipe Viana de Almeida>Então, tranquilo,
+vou sempre para todos os repositórios e</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/232-1
+00:35:53.597 --> 00:35:58.196
+<v Felipe Viana de Almeida>vou depois eu vou sentar aqui com Germano.
+Igual eu falei da hora que eu lembro de</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/231-0
+00:35:57.903 --> 00:35:59.983
+<v Ronaldo Robledo Mendes De Souza>Sim, sim. Sim.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/232-2
+00:35:58.196 --> 00:36:01.743
+<v Felipe Viana de Almeida>uma coisa, ele lembra de outra.
+A gente consegue ir juntando e.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/233-0
+00:36:01.263 --> 00:36:05.356
+<v Ronaldo Robledo Mendes De Souza>Não, tranquilo, eu vou.
+Eu vou tentar marcar uma reunião com o</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/233-1
+00:36:05.356 --> 00:36:08.345
+<v Ronaldo Robledo Mendes De Souza>pessoal,
+ou com os pios para mim buscar essas</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/233-2
+00:36:08.345 --> 00:36:13.479
+<v Ronaldo Robledo Mendes De Souza>informações a respeito de negócios e de
+funcionalidades que precisam ainda ser</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/233-3
+00:36:13.479 --> 00:36:17.183
+<v Ronaldo Robledo Mendes De Souza>feitas aí, certo?
+Se você tiver também já aí, ou Felipe.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/234-0
+00:36:17.663 --> 00:36:22.762
+<v Ronaldo Robledo Mendes De Souza>É a respeito de algumas funcionalidades
+que já estão aí no na Sprint ou na no</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/234-1
+00:36:22.762 --> 00:36:25.900
+<v Ronaldo Robledo Mendes De Souza>Roadmap de vocês, pode me mandar também,
+tá? É,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/234-2
+00:36:25.900 --> 00:36:31.327
+<v Ronaldo Robledo Mendes De Souza>mas eu vou pedir para a PO é verificar se
+ela tem uns documentos de negócio lá que</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/234-3
+00:36:31.327 --> 00:36:33.223
+<v Ronaldo Robledo Mendes De Souza>eu acredito que não deva ter.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/236-0
+00:36:35.183 --> 00:36:38.880
+<v Ronaldo Robledo Mendes De Souza>eu vou pedir para mandar os documentos de
+negócio pelo menos falando de cada</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/236-1
+00:36:38.880 --> 00:36:42.434
+<v Ronaldo Robledo Mendes De Souza>funcionalidade e o fluxo dela para a
+gente conseguir criar os diagramas e</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/236-2
+00:36:42.434 --> 00:36:46.371
+<v Ronaldo Robledo Mendes De Souza>verificar como é que vai funcionar essa
+arquitetura aí mas a ideia principalmente</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/235-0
+00:36:45.023 --> 00:36:45.423
+<v Felipe Viana de Almeida>Yeah.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/236-3
+00:36:46.371 --> 00:36:49.829
+<v Ronaldo Robledo Mendes De Souza>é melhorar essa arquitetura aí é
+verificar o que que a gente pode fazer</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/236-4
+00:36:49.829 --> 00:36:53.430
+<v Ronaldo Robledo Mendes De Souza>para melhorar então a gente vai ter
+outras reuniões depois aí para a gente</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/236-5
+00:36:53.430 --> 00:36:54.343
+<v Ronaldo Robledo Mendes De Souza>discutir a respeito</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/237-0
+00:36:54.383 --> 00:36:58.756
+<v Ronaldo Robledo Mendes De Souza>do do que eu já levantei e as e os pontos
+de melhorias que a gente precisa adotar</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/237-1
+00:36:58.756 --> 00:36:59.503
+<v Ronaldo Robledo Mendes De Souza>beleza Felipe?</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/240-0
+00:37:01.023 --> 00:37:06.631
+<v Felipe Viana de Almeida>Não, maravilha, maravilha. É bom,
+acho que igual foi que eu acho que o os</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/238-0
+00:37:02.343 --> 00:37:02.703
+<v Ronaldo Robledo Mendes De Souza>That.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/240-1
+00:37:06.631 --> 00:37:11.859
+<v Felipe Viana de Almeida>design de serviço vai ter isso,
+esse que você precisa aí de roadmap,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/240-2
+00:37:11.859 --> 00:37:15.876
+<v Felipe Viana de Almeida>de demanda ações.
+Aí a gente tem uma ideia por cima,</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/240-3
+00:37:15.876 --> 00:37:20.423
+<v Felipe Viana de Almeida>mas como não é muito a nossa função, né?
+Então a gente não.</v>
+
+c6c63bf7-fb36-46db-b7e2-8b571872c4d1/239-0
+00:37:19.783 --> 00:37:20.143
+<v Ronaldo Robledo Mendes De Souza>Mhm.</v>
